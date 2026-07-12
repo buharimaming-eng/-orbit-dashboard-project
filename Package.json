@@ -1,0 +1,29 @@
+[7/12, 9:43 PM] BUHARi: {
+  "name": "@workspace/db",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./schema": "./src/schema/index.ts"
+  },
+  "scripts": {
+    "push": "drizzle-kit push --config ./drizzle.config.ts",
+    "push-force": "drizzle-kit push --force --config ./drizzle.config.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "catalog:",
+    "drizzle-zod": "^0.8.3",
+    "pg": "^8.20.0",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:",
+    "@types/pg": "^8.20.0",
+    "drizzle-kit": "^0.31.10"
+  }
+}
+[7/12, 9:48 PM] BUHARi: https://replit.com/@buharialmustaph/Orbit-Dashboard?mobileWebview=1&forceTheme=replitDark&vBonsai=2.186.1&bonsaiPlatform=android&themeRevision=2026-07-07T16%253A48%253A37.145Z&errorTrace=227a7bef-7cf2-4291-8944-8bd57850454e&mobileBridge=1&hideBottomBar=1&supportsUpsellBridge=1&permissionRequest=1&workspace2=1&webviewBridge=1&storeReviewPrompt=1#replit.md
+[7/12, 9:53 PM] BUHARi: https://replit.com/@buharialmustaph/Orbit-Dashboard?mobileWebview=1&forceTheme=replitDark&vBonsai=2.186.1&bonsaiPlatform=android&themeRevision=2026-07-07T16%253A48%253A37.145Z&errorTrace=6f1ae7e9-5921-4d0a-811f-31823f13ade2&mobileBridge=1&hideBottomBar=1&supportsUpsellBridge=1&permissionRequest=1&workspace2=1&webviewBridge=1&storeReviewPrompt=1#artifacts/api-server/package.json
+[7/12, 9:58 PM] BUHARi: https://replit.com/@buharialmustaph/Orbit-Dashboard?mobileWebview=1&forceTheme=replitDark&vBonsai=2.186.1&bonsaiPlatform=android&themeRevision=2026-07-07T16%253A48%253A37.145Z&errorTrace=6f29b943-bbb6-4621-865a-e77f960fb03c&mobileBridge=1&hideBottomBar=1&supportsUpsellBridge=1&permissionRequest=1&workspace2=1&webviewBridge=1&storeReviewPrompt=1#lib/db/src/schema/index.ts
+[7/12, 10:01 PM] BUHARi: https://replit.com/@buharialmustaph/Orbit-Dashboard?mobileWebview=1&forceTheme=replitDark&vBonsai=2.186.1&bonsaiPlatform=android&themeRevision=2026-07-07T16%253A48%253A37.145Z&errorTrace=6f29b943-bbb6-4621-865a-e77f960fb03c&mobileBridge=1&hideBottomBar=1&supportsUpsellBridge=1&permissionRequest=1&workspace2=1&webviewBridge=1&storeReviewPrompt=1#lib/db/drizzle.config.ts
